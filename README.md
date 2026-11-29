@@ -33,7 +33,8 @@ Hover to expand, scroll to switch views. The island reacts to what's happening o
 
 | | Module | What you get |
 | :---: | :--- | :--- |
-| 🎵 | **Media** | Album art, track info, live waveform, playback controls, and **synced lyrics** |
+| 🎵 | **Media** | Album art, track info, live waveform, playback controls, and the current **synced lyric line** |
+| 🎤 | **Lyrics page** | Scroll or swipe to a full lyrics view: 5 synced lines, with the one being sung highlighted |
 | 📅 | **Calendar** | A clean monthly grid with today in your accent colour |
 | 🌤️ | **Weather** | Temperature, feels-like, wind and humidity |
 | 🖥️ | **Hardware monitor** | CPU, RAM, GPU, disk and network, turning amber at 75% and red at 90% |
@@ -50,6 +51,10 @@ Hover to expand, scroll to switch views. The island reacts to what's happening o
 ![Dynamic Island surfaces](https://raw.githubusercontent.com/devcode90/Dynamic-Island-for-Windows/793cf954d51aa9748c39d544187fab6e25ecd0fb/previews/Full-preview-v2.png)
 
 </div>
+
+### 🎤 Sing along
+
+Play a song and the expanded media view shows the current lyric line above the progress bar, timed to the music. Scroll or swipe to the **lyrics page** for five lines at once, with the current line highlighted as the song moves. Lyrics come from [lrclib.net](https://lrclib.net). Turn them on or off with `Lyrics=` and `LyricsPage=` in `settings.ini`.
 
 ### 🎨 Make it yours
 
